@@ -1,0 +1,101 @@
+body {
+  background: radial-gradient(circle at 20% 20%, #e5d4ff, #f5f5f5 80%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+/* עיגולים דקורטיביים ברקע */
+body::before,
+body::after {
+  content: "";
+  position: absolute;
+  border-radius: 1000%;
+  background: rgba(124, 77, 255, 0.1);
+  z-index: 0;
+}
+
+body::before {
+  width: 500px;
+  height: 500px;
+  top: -100px;
+  left: -100px;
+}
+
+body::after {
+  width: 600px;
+  height: 600px;
+  bottom: -150px;
+  right: -150px;
+}
+
+.phone {
+  width: 360px;
+  height: 640px;
+  background-color: #ffffff;
+  border-radius: 30px;
+  box-shadow: 0 15px 25px rgba(199, 16, 129, 0.15);
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.star {
+  position: absolute;
+  color: #7c4dff;
+  font-size: 18px;
+}
+.star1 { top: 50px; left: 30px; }
+.star2 { top: 120px; right: 40px; font-size: 22px; }
+.star3 { top: 200px; left: 80px; font-size: 14px; }
+
+.credit-card {
+  margin-top: 0;
+  transform: translateY(90px) rotate(-18deg);
+  filter: drop-shadow(0 8px 15px rgba(0, 0, 0, 0.25));
+}
+
+.credit-card img {
+  width: 300px;
+  border-radius: 15px;
+}
+
+h1 {
+  margin-top: 248px;
+  font-size: 26px;
+  font-weight: bold;
+  color: #222;
+  position: relative;
+}
+
+p {
+  font-size: 14px;
+  color: #777;
+  margin-top: 0;
+  margin-bottom: 0;
+  line-height: 1.5;
+}
+
+.start-btn {
+  margin-top: 10px;
+  margin-bottom: 0;
+  width: 80%;
+  padding: 14px;
+  background: linear-gradient(to right, #7c4dff, #a78bfa);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(124, 77, 255, 0.3);
+}
+
+.start-btn:hover {
+  background: linear-gradient(to right, #6e3fff, #9279f7);
+}
